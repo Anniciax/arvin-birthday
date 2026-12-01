@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>A Birthday Evening for Arvin</title>
+<style>
+:root{--bg:#090909;--panel:#141311;--gold:#d8bd82;--muted:#b9ad97;--white:#f7f2e9}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top,#292216 0%,#0b0a08 48%,#050505 100%);color:var(--white);font-family:Georgia,"Times New Roman",serif;min-height:100vh}
+main{width:min(720px,100%);margin:auto;padding:34px 20px 60px}
+.eyebrow{letter-spacing:.25em;text-transform:uppercase;color:var(--gold);font:11px Arial,sans-serif;text-align:center}
+h1{text-align:center;font-weight:400;font-size:clamp(38px,9vw,66px);line-height:1.02;margin:22px 0 12px}
+h1 span{color:var(--gold);font-style:italic}
+.subtitle{text-align:center;color:var(--muted);font:13px Arial,sans-serif;letter-spacing:.12em}
+.rule{height:1px;background:linear-gradient(90deg,transparent,#9c8050,transparent);margin:30px 0}
+.count{text-align:center;padding:22px 12px;border:1px solid #5e4c30;border-radius:18px;background:#100e0b}
+.count h2,.section-title{font-size:22px;font-weight:400;color:var(--gold);text-align:center;margin:0 0 18px}
+.timer{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.unit{min-width:65px;padding:9px 7px;background:#1c1913;border-radius:10px}
+.num{display:block;font: bold 28px Arial,sans-serif;color:var(--white)}
+.unit small{font:10px Arial,sans-serif;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+section{margin:34px 0}
+.details{text-align:center;color:var(--muted);line-height:1.8;font:14px Arial,sans-serif}
+.details strong{color:var(--white);font-weight:500}
+.timeline{display:grid;gap:12px}
+.item{display:grid;grid-template-columns:82px 1fr;gap:14px;padding:16px;border:1px solid #393126;border-radius:12px;background:#11100e}
+.time{color:var(--gold);font:12px Arial,sans-serif;letter-spacing:.08em;padding-top:3px}
+.item h3{margin:0 0 5px;font-size:17px;font-weight:400}
+.item p{margin:0;color:var(--muted);font:13px/1.5 Arial,sans-serif}
+button,.song-link{display:inline-block;border:1px solid var(--gold);background:transparent;color:var(--gold);padding:13px 20px;border-radius:999px;font:12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer}
+.center{text-align:center}
+.letter{display:none;margin-top:20px;padding:22px;border:1px solid #6e5837;border-radius:14px;background:#15120d;color:#e9dfcc;font-size:16px;line-height:1.75;white-space:pre-line}
+.letter.show{display:block}
+.song-note{font:12px/1.6 Arial,sans-serif;color:var(--muted);text-align:center}
+footer{text-align:center;color:#766c5a;font:11px Arial,sans-serif;letter-spacing:.12em;margin-top:42px}
+@media(max-width:380px){main{padding:28px 14px}.item{grid-template-columns:68px 1fr}.num{font-size:24px}}
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">A little something for you</p>
+  <h1>For the birthday boy,<br><span>Arvin.</span></h1>
+  <p class="subtitle">AN EVENING MADE A LITTLE MORE SPECIAL</p>
+  <div class="rule"></div>
+
+  <div class="count">
+    <h2>Until your birthday dinner</h2>
+    <div class="timer" aria-live="polite">
+      <div class="unit"><span class="num" id="days">--</span><small>Days</small></div>
+      <div class="unit"><span class="num" id="hours">--</span><small>Hours</small></div>
+      <div class="unit"><span class="num" id="minutes">--</span><small>Minutes</small></div>
+      <div class="unit"><span class="num" id="seconds">--</span><small>Seconds</small></div>
+    </div>
+  </div>
+
+  <section>
+    <h2 class="section-title">The invitation</h2>
+    <div class="details">
+      <strong>December 21, 2026 · 6:00 PM</strong><br>
+      NIU · The Podium<br>
+      A table for two. Just us.
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Our little itinerary</h2>
+    <div class="timeline">
+      <div class="item"><div class="time">5:00 PM</div><div><h3>Meet me</h3><p>Let's start our evening together.</p></div></div>
+      <div class="item"><div class="time">5:30 PM</div><div><h3>A little wandering</h3><p>Explore The Podium and enjoy the pre-dinner moments.</p></div></div>
+      <div class="item"><div class="time">6:00 PM</div><div><h3>Dinner at NIU</h3><p>Our birthday dinner for two.</p></div></div>
+      <div class="item"><div class="time">After</div><div><h3>One more surprise</h3><p>Cake, presents, photos, and more memories.</p></div></div>
+    </div>
+    <p class="song-note">The schedule is a little flexible — the best part is spending the evening with you.</p>
+  </section>
+
+  <section class="center">
+    <h2 class="section-title">A little note for you</h2>
+    <button id="reveal" type="button" aria-expanded="false">Open your letter ♡</button>
+    <div class="letter" id="letter">Hi, birthday boy.
+
+I know today is supposed to be all about you, but I hope you know how happy I am that I get to be part of your special day.
+
+I don't know if I say this enough, but I'm genuinely grateful that our paths crossed. Somewhere between our conversations, random dates, little arguments, laughs, and all the ordinary moments, you became someone I look forward to having around.
+
+I hope this new chapter brings you everything you've been working for. I hope you get closer to the things you dream about, find reasons to be proud of yourself, and experience the kind of happiness that makes even the simplest days feel special.
+
+I also hope you never forget how much you deserve good things. Not just today, not just on your birthday, but even on the days when things don't go as planned.
+
+Thank you for letting me get to know you, for making memories with me, and for being part of my days. I may not always have the perfect words, but I hope my little ways of showing up remind you that you are appreciated.
+
+Here's to more food trips, spontaneous plans, random conversations, pickleball dates, and memories we haven't made yet.
+
+Happy birthday, Arvin.
+
+I'm happy it's you. ♡
+
+Love,
+Your favorite person (obviously).</div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Our song</h2>
+    <p class="song-note">Add your chosen Spotify song link here before publishing. Replace the placeholder link in the HTML with your song's share link.</p>
+    <div class="center"><a class="song-link" href="https://open.spotify.com/" target="_blank" rel="noopener">Add our song</a></div>
+  </section>
+  <footer>MADE WITH LOVE · DECEMBER 21, 2026</footer>
+</main>
+<script>
+const target = new Date("2026-12-21T18:00:00+08:00").getTime();
+function tick(){
+ const diff = Math.max(0,target-Date.now());
+ const values={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};
+ Object.entries(values).forEach(([id,val])=>document.getElementById(id).textContent=String(val).padStart(2,"0"));
+}
+tick();setInterval(tick,1000);
+document.getElementById("reveal").addEventListener("click",()=>{
+ const letter=document.getElementById("letter"),open=letter.classList.toggle("show");
+ document.getElementById("reveal").textContent=open?"Close your letter":"Open your letter ♡";
+ document.getElementById("reveal").setAttribute("aria-expanded",String(open));
+});
+</script>
+</body>
+</html>
